@@ -12,7 +12,7 @@
 pydantic[email]==2.13.4
 requests==2.34.2
 playwright==1.61.0
-langgraph==1.2.9
+langgraph==1.2.14
 chromadb==1.5.9
 ollama==0.6.2
 python-dotenv==1.2.2
